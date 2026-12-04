@@ -13,6 +13,7 @@ https://omnidoc-ai-qywo5b37ag38rcmdc8eh.streamlit.app/
 - Key information extraction
 - Document search and analytics
 - Download PDF reports
+
 This folder contains a web version of the OmniDoc AI desktop project. It supports PDF, DOCX and TXT uploads, document summaries, entity extraction, document Q&A, text search, vocabulary analytics, and CSV/PDF exports.
 
 ## Run on your computer
